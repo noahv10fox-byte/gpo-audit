@@ -1,0 +1,6 @@
+gpo,name,value,path
+Domain Workstations,AlwaysInstallElevated,1,Computer\Windows Installer
+Domain Workstations,DefaultPassword,Winter2026!,Computer\Security Options
+Domain Workstations,RequireSecuritySignature,0,
+Domain Workstations,EnableFirewall,1,
+Domain Workstations,NoDriveTypeAutoRun,0,

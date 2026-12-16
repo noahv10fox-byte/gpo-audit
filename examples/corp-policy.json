@@ -1,0 +1,30 @@
+{
+  "name": "Corp Baseline",
+  "settings": [
+    {
+      "name": "EnableLUA",
+      "value": false,
+      "path": "Computer Configuration\\Security Options"
+    },
+    {
+      "name": "AlwaysInstallElevated",
+      "value": 0
+    },
+    {
+      "name": "MinimumPasswordLength",
+      "value": 8
+    },
+    {
+      "name": "UseLogonCredential",
+      "value": 1
+    },
+    {
+      "name": "LmCompatibilityLevel",
+      "value": 3
+    },
+    {
+      "name": "EnableFirewall",
+      "value": true
+    }
+  ]
+}
